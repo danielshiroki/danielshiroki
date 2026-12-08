@@ -38,8 +38,6 @@ Gosto de construir soluções que transformam dados em informações úteis, red
 | Projeto | Descrição |
 | --- | --- |
 | [Integração musical com Django](https://github.com/danielshiroki/Spotify-Clone) | Projeto de estudo adaptado para a API Jamendo, com autenticação e PostgreSQL. |
-| [CS50 — Introdução à programação com Python](https://github.com/danielshiroki/CS50-s-Introducao-a-programacao-em-python) | Repositório de estudos e exercícios de Python. |
-| [HTML e CSS](https://github.com/danielshiroki/html-css) | Estudos de desenvolvimento web e fundamentos de interfaces. |
 
 ## Formação
 
